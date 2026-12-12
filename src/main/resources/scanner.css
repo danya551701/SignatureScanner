@@ -1,0 +1,23 @@
+/* Простое оформление в зелёных и золотистых тонах. */
+.root {
+    -fx-base: #f2f1ea;
+    -fx-background-color: #f5f3eb;
+    -fx-accent: #174d3b;
+    -fx-focus-color: #927438;
+    -fx-faint-focus-color: #92743822;
+}
+.button.primary {
+    -fx-background-color: #174d3b;
+    -fx-text-fill: white;
+    -fx-border-color: #a88a48;
+    -fx-border-radius: 3px;
+    -fx-background-radius: 3px;
+}
+.button.primary:hover { -fx-background-color: #24634d; }
+.button.primary:focused { -fx-border-color: #d0ad62; }
+.button.danger { -fx-text-fill: #923c30; }
+.tab-pane .tab-header-background { -fx-background-color: #e5dcc5; }
+.tab-pane .tab:selected { -fx-background-color: #f5f3eb; }
+.tab-pane .tab:selected .tab-label { -fx-text-fill: #174d3b; }
+.progress-bar .bar { -fx-background-color: #174d3b; }
+.scan-status { -fx-text-fill: #174d3b; }
